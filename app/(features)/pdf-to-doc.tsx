@@ -1,10 +1,15 @@
 import React, { useState } from 'react';
 import { View, Text, Button, StyleSheet, Alert, ActivityIndicator } from 'react-native';
 import * as DocumentPicker from 'expo-document-picker';
+import { supabase } from '@/lib/supabase';
+import * as Linking from 'expo-linking';
+import { decode } from 'base64-arraybuffer';
+import * as FileSystem from 'expo-file-system';
 
 export default function PdfToDocScreen() {
   const [pdfFile, setPdfFile] = useState<DocumentPicker.DocumentPickerAsset | null>(null);
   const [loading, setLoading] = useState(false);
+  const [docUrl, setDocUrl] = useState('');
 
   const pickPdfFile = async () => {
     try {
@@ -13,6 +18,7 @@ export default function PdfToDocScreen() {
       });
       if (result.assets && result.assets.length > 0) {
         setPdfFile(result.assets[0]);
+        setDocUrl(''); // Clear previous results
       }
     } catch (err) {
       console.log('Error picking document:', err);
@@ -20,26 +26,52 @@ export default function PdfToDocScreen() {
     }
   };
 
-  const handleConvertToDoc = (format: 'Word' | 'Google Docs') => {
+  const handleConvertToDoc = async (format: 'Word' | 'Google Docs') => {
     if (!pdfFile) {
       Alert.alert('No File Selected', 'Please pick a PDF file to convert.');
       return;
     }
 
     setLoading(true);
+    setDocUrl('');
 
-    // In a real application, you would upload the PDF file to a backend service.
-    // This service would use a powerful library or a cloud API (like Adobe PDF Services or Google's Document AI)
-    // to perform the complex task of converting the PDF into an editable document.
-    // For demonstration, we'll simulate this process.
-    setTimeout(() => {
+    try {
+      // 1. Upload the selected PDF to Supabase Storage
+      const fileContent = await FileSystem.readAsStringAsync(pdfFile.uri, {
+        encoding: FileSystem.EncodingType.Base64,
+      });
+      
+      const filePath = `uploads/${pdfFile.name}`;
+      
+      const { error: uploadError } = await supabase.storage
+        .from('documents') // Note: Using the 'documents' bucket for simplicity
+        .upload(filePath, decode(fileContent), {
+          contentType: 'application/pdf',
+          upsert: true, // Overwrite file if it exists
+        });
+
+      if (uploadError) {
+        throw uploadError;
+      }
+
+      // 2. Call the Edge Function with the path to the uploaded file
+      const { data, error: functionError } = await supabase.functions.invoke('pdf-to-doc', {
+        body: { filePath, format },
+      });
+
+      if (functionError) {
+        throw functionError;
+      }
+
+      setDocUrl(data.publicUrl);
+      Alert.alert('Success', `Your document is ready to download.`);
+
+    } catch (error) {
+      console.error('Error converting document:', error);
+      Alert.alert('Error', 'There was an error converting your document.');
+    } finally {
       setLoading(false);
-      Alert.alert(
-        'Conversion Successful',
-        `"${pdfFile.name}" has been converted to a ${format} document.`,
-        [{ text: 'OK' }]
-      );
-    }, 2000);
+    }
   };
 
   return (
@@ -64,6 +96,12 @@ export default function PdfToDocScreen() {
           <Button title="Convert to Google Doc" onPress={() => handleConvertToDoc('Google Docs')} />
         </View>
       )}
+
+      {docUrl ? (
+        <View style={styles.downloadButton}>
+          <Button title="Open Document" onPress={() => Linking.openURL(docUrl)} />
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -96,5 +134,8 @@ const styles = StyleSheet.create({
   },
   buttonSpacer: {
     width: 20,
+  },
+  downloadButton: {
+    marginTop: 20,
   },
 });

@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
-import { View, Text, Button, StyleSheet, Alert, Image, FlatList } from 'react-native';
+import { View, Text, Button, StyleSheet, Alert, FlatList, Image, Platform } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
+import * as Print from 'expo-print';
+import * as Sharing from 'expo-sharing';
 
 export default function PdfMakerScreen() {
   const [images, setImages] = useState<ImagePicker.ImagePickerAsset[]>([]);
@@ -17,20 +19,51 @@ export default function PdfMakerScreen() {
     }
   };
 
-  const createPdf = () => {
+  const createPdf = async () => {
     if (images.length === 0) {
       Alert.alert('No Images Selected', 'Please select some images to create a PDF.');
       return;
     }
 
-    // In a real application, you would use a library like 'react-native-pdf-lib'
-    // or send the images to a backend server to generate the PDF. This process would
-    // involve creating a new PDF document and drawing each image onto a new page.
-    Alert.alert(
-      'PDF Created',
-      `A PDF has been created with ${images.length} images.`,
-      [{ text: 'OK' }]
-    );
+    // Create an HTML string with all the selected images
+    const imageHtml = images.map(image => 
+      `<img src="${image.uri}" style="width: 100%; margin-bottom: 20px;" />`
+    ).join('');
+
+    const html = `
+      <html>
+        <head>
+          <style>
+            @page { margin: 20px; }
+            body { font-family: sans-serif; }
+          </style>
+        </head>
+        <body>
+          ${imageHtml}
+        </body>
+      </html>
+    `;
+
+    try {
+      if (Platform.OS === 'web') {
+        await Print.printAsync({ html });
+      } else {
+        const { uri } = await Print.printToFileAsync({ html });
+        
+        if (!(await Sharing.isAvailableAsync())) {
+          Alert.alert('Sharing Not Available', 'Sharing is not available on this device.');
+          return;
+        }
+
+        await Sharing.shareAsync(uri, {
+          mimeType: 'application/pdf',
+          dialogTitle: 'Share your PDF file',
+        });
+      }
+    } catch (error) {
+      console.error('Error creating or sharing PDF:', error);
+      Alert.alert('Error', 'Failed to create or share the PDF.');
+    }
   };
 
   return (

@@ -1,24 +1,40 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, Button, StyleSheet, Alert } from 'react-native';
+import { supabase } from '@/lib/supabase';
+import * as Linking from 'expo-linking';
 
 export default function PptMakerScreen() {
   const [text, setText] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [pptUrl, setPptUrl] = useState('');
 
-  const createPpt = () => {
+  const createPpt = async () => {
     if (!text.trim()) {
       Alert.alert('Empty Content', 'Please enter some content for the presentation.');
       return;
     }
 
-    // In a real application, generating a PowerPoint file on the client-side is very complex.
-    // You would typically send the text content to a backend server. This server would
-    // use a library like 'pptxgenjs' (for Node.js) to construct the presentation slides
-    // and then send the file back to the client for download.
-    Alert.alert(
-      'PPT Created',
-      'Your presentation has been created.',
-      [{ text: 'OK' }]
-    );
+    setLoading(true);
+    setPptUrl('');
+
+    try {
+      const { data, error } = await supabase.functions.invoke('create-ppt', {
+        body: { text },
+      });
+
+      if (error) {
+        throw error;
+      }
+
+      setPptUrl(data.publicUrl);
+      Alert.alert('Success', 'Your presentation is ready to download.');
+
+    } catch (error) {
+      console.error('Error creating presentation:', error);
+      Alert.alert('Error', 'There was an error creating your presentation.');
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -28,12 +44,18 @@ export default function PptMakerScreen() {
       </Text>
       <TextInput
         style={styles.input}
-        placeholder="e.g., # Slide 1 Title\n- Bullet point 1\n---\n# Slide 2 Title\nContent for slide 2"
+        placeholder="e.g., Slide 1 Title\n- Bullet point 1\n---\nSlide 2 Title\nContent for slide 2"
         value={text}
         onChangeText={setText}
         multiline
       />
-      <Button title="Create PowerPoint" onPress={createPpt} />
+      <Button title={loading ? 'Creating...' : 'Create PowerPoint'} onPress={createPpt} disabled={loading} />
+
+      {pptUrl ? (
+        <View style={styles.downloadButton}>
+          <Button title="Open Presentation" onPress={() => Linking.openURL(pptUrl)} />
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -59,5 +81,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     paddingTop: 10,
     textAlignVertical: 'top',
+  },
+  downloadButton: {
+    marginTop: 20,
   },
 });

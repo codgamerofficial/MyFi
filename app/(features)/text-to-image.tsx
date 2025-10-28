@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, Button, Image, StyleSheet, ActivityIndicator, Keyboard } from 'react-native';
+import { supabase } from '@/lib/supabase';
 
 export default function TextToImageScreen() {
   const [prompt, setPrompt] = useState('');
@@ -13,13 +14,24 @@ export default function TextToImageScreen() {
     setLoading(true);
     setImageUrl('');
 
-    // Simulate API call to a text-to-image service
-    // In a real app, you would make a network request to a service like DALL-E or Stable Diffusion
-    setTimeout(() => {
-      const-placeholderImageUrl = `https://picsum.photos/seed/${encodeURIComponent(prompt)}/400/400`;
+    try {
+      const { data, error } = await supabase.functions.invoke('generate-image', {
+        body: { prompt },
+      });
+
+      if (error) {
+        throw error;
+      }
+
+      setImageUrl(data.imageUrl);
+    } catch (error) {
+      console.error('Error generating image:', error);
+      // For demonstration, fallback to a placeholder if the function fails
+      const placeholderImageUrl = `https://picsum.photos/seed/${encodeURIComponent(prompt)}/400/400`;
       setImageUrl(placeholderImageUrl);
+    } finally {
       setLoading(false);
-    }, 2000);
+    }
   };
 
   return (
@@ -64,7 +76,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
     paddingHorizontal: 10,
   },
-  loader: {
+  loader:. {
     marginTop: 20,
   },
   image: {

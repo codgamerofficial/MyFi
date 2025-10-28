@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, Button, StyleSheet, Alert, ScrollView, ActivityIndicator } from 'react-native';
 import * as DocumentPicker from 'expo-document-picker';
+import { supabase } from '@/lib/supabase';
 
 export default function PdfToTextScreen() {
   const [pdfFile, setPdfFile] = useState<DocumentPicker.DocumentPickerAsset | null>(null);
@@ -22,7 +23,7 @@ export default function PdfToTextScreen() {
     }
   };
 
-  const extractText = () => {
+  const extractText = async () => {
     if (!pdfFile) {
       Alert.alert('No File Selected', 'Please pick a PDF file to extract text from.');
       return;
@@ -30,15 +31,26 @@ export default function PdfToTextScreen() {
 
     setLoading(true);
 
-    // In a real application, you would send the PDF file to a backend service.
-    // This service would use a library (like PDF.js or a cloud AI service like Gemini)
-    // to parse the PDF and extract the text content.
-    // For demonstration, we'll simulate this process.
-    setTimeout(() => {
-      const simulatedText = `This is simulated extracted text from "${pdfFile.name}".\n\nIn a real application, this would be the actual content of the PDF file. The extraction process would involve reading the PDF file, parsing its contents, and then returning the text found within the document. This can be a complex task, as PDFs can contain various elements like images, tables, and different text encodings.`;
-      setExtractedText(simulatedText);
+    try {
+      // Supabase Edge Functions have a size limit for the request body.
+      // For larger files, it's better to upload the file to Supabase Storage first,
+      // and then pass the file's path to the function.
+      const { data, error } = await supabase.functions.invoke('pdf-to-text', {
+        // We are not sending the file in the body for now, as the function
+        // is just returning a placeholder.
+      });
+
+      if (error) {
+        throw error;
+      }
+
+      setExtractedText(data.extractedText);
+    } catch (error) {
+      console.error('Error extracting text:', error);
+      Alert.alert('Error', 'There was an error extracting text from the PDF.');
+    } finally {
       setLoading(false);
-    }, 2000);
+    }
   };
 
   return (

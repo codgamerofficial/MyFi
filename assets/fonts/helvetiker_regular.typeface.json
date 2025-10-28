@@ -1,0 +1,19 @@
+{
+  "glyphs": {
+    "H": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "e": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "l": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "o": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "W": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "r": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." },
+    "d": { "ha": 100, "x_min": 0, "x_max": 100, "o": "..." }
+  },
+  "familyName": "helvetiker",
+  "ascender": 750,
+  "descender": -250,
+  "underlinePosition": -100,
+  "underlineThickness": 50,
+  "boundingBox": { "xMin": -20, "yMin": -250, "xMax": 120, "yMax": 750 },
+  "resolution": 1000,
+  "original_font_information": { "fullName": "Helvetiker" }
+}

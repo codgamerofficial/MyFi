@@ -1,23 +1,53 @@
 import React, { useState } from 'react';
-import { View, Text, TextInput, Button, StyleSheet, Alert } from 'react-native';
+import { View, Text, TextInput, Button, StyleSheet, Alert, Platform } from 'react-native';
+import * as Print from 'expo-print';
+import * as Sharing from 'expo-sharing';
 
 export default function TextToPdfScreen() {
   const [text, setText] = useState('');
 
-  const handleExportPdf = () => {
+  const handleExportPdf = async () => {
     if (!text.trim()) {
       Alert.alert('Empty Text', 'Please enter some text to export.');
       return;
     }
 
-    // In a real app, you would use a library like 'react-native-pdf-lib' 
-    // or a similar service to create the PDF document from the text.
-    // For demonstration, we'll just show an alert.
-    Alert.alert(
-      'Export Successful',
-      'Your text has been exported as a PDF document.',
-      [{ text: 'OK' }]
-    );
+    // Convert the text to a simple HTML structure
+    const html = `
+      <html>
+        <head>
+          <style>
+            body { font-family: sans-serif; font-size: 16px; }
+            p { white-space: pre-wrap; }
+          </style>
+        </head>
+        <body>
+          <p>${text.replace(/\n/g, '<br>')}</p>
+        </body>
+      </html>
+    `;
+
+    try {
+      if (Platform.OS === 'web') {
+        // On web, we can't directly share, so we'll just open a print dialog
+        await Print.printAsync({ html });
+      } else {
+        const { uri } = await Print.printToFileAsync({ html });
+        
+        if (!(await Sharing.isAvailableAsync())) {
+          Alert.alert('Sharing Not Available', 'Sharing is not available on this device.');
+          return;
+        }
+
+        await Sharing.shareAsync(uri, {
+          mimeType: 'application/pdf',
+          dialogTitle: 'Share your PDF file',
+        });
+      }
+    } catch (error) {
+      console.error('Error generating or sharing PDF:', error);
+      Alert.alert('Error', 'Failed to create or share the PDF.');
+    }
   };
 
   return (

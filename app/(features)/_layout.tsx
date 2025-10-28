@@ -1,8 +1,18 @@
 import { Stack } from 'expo-router';
+import { useTheme } from '@/hooks/useTheme';
 
 export default function FeaturesLayout() {
+  const { colors } = useTheme();
+
   return (
-    <Stack>
+    <Stack
+      screenOptions={{
+        headerStyle: {
+          backgroundColor: colors.card,
+        },
+        headerTintColor: colors.text,
+      }}
+    >
       <Stack.Screen name="text-to-image" options={{ title: 'Text to Image' }} />
       <Stack.Screen name="text-to-doc" options={{ title: 'Text to Doc' }} />
       <Stack.Screen name="text-to-pdf" options={{ title: 'Text to PDF' }} />

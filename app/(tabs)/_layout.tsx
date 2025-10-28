@@ -1,12 +1,23 @@
 import { Tabs } from 'expo-router';
 import React from 'react';
 
-import { TabBarIcon } from '@/components/navigation/TabBarIcon';
 import { Colors } from '@/constants/Colors';
 import { useColorScheme } from '@/hooks/useColorScheme';
+import { Ionicons } from '@expo/vector-icons';
+import { Redirect } from 'expo-router';
+import { useSession } from '../_layout';
 
 export default function TabLayout() {
+  const { session, loading } = useSession();
   const colorScheme = useColorScheme();
+
+  if (loading) {
+    return null; // or a loading spinner
+  }
+
+  if (!session) {
+    return <Redirect href="/auth" />;
+  }
 
   return (
     <Tabs
@@ -19,7 +30,7 @@ export default function TabLayout() {
         options={{
           title: 'Generate',
           tabBarIcon: ({ color, focused }) => (
-            <TabBarIcon name={focused ? 'home' : 'home-outline'} color={color} />
+            <Ionicons name={focused ? 'home' : 'home-outline'} color={color} size={24}/>
           ),
         }}
       />
@@ -28,7 +39,7 @@ export default function TabLayout() {
         options={{
           title: 'Convert',
           tabBarIcon: ({ color, focused }) => (
-            <TabBarIcon name={focused ? 'repeat' : 'repeat-outline'} color={color} />
+            <Ionicons name={focused ? 'repeat' : 'repeat-outline'} color={color} size={24}/>
           ),
         }}
       />
@@ -37,7 +48,7 @@ export default function TabLayout() {
         options={{
           title: 'Utilities',
           tabBarIcon: ({ color, focused }) => (
-            <TabBarIcon name={focused ? 'apps' : 'apps-outline'} color={color} />
+            <Ionicons name={focused ? 'apps' : 'apps-outline'} color={color} size={24}/>
           ),
         }}
       />

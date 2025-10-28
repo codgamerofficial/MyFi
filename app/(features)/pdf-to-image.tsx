@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import { View, Text, Button, StyleSheet, Alert, ActivityIndicator, Image } from 'react-native';
 import * as DocumentPicker from 'expo-document-picker';
+import { supabase } from '@/lib/supabase';
+import { decode } from 'base64-arraybuffer';
+import * as FileSystem from 'expo-file-system';
 
 export default function PdfToImageScreen() {
   const [pdfFile, setPdfFile] = useState<DocumentPicker.DocumentPickerAsset | null>(null);
@@ -22,23 +25,51 @@ export default function PdfToImageScreen() {
     }
   };
 
-  const convertToImage = () => {
+  const convertToImage = async () => {
     if (!pdfFile) {
       Alert.alert('No File Selected', 'Please pick a PDF file to convert.');
       return;
     }
 
     setLoading(true);
+    setImageUrl('');
 
-    // In a real application, you would upload the PDF file to a backend service.
-    // This service would use a library (like 'pdf-poppler' or 'imagemagick')
-    // to convert the first page (or all pages) of the PDF into an image.
-    // For demonstration, we'll simulate this with a timeout and a placeholder image.
-    setTimeout(() => {
-      const placeholderImageUrl = `https://picsum.photos/seed/${encodeURIComponent(pdfFile.name)}/400/500`;
-      setImageUrl(placeholderImageUrl);
+    try {
+      // 1. Upload the selected PDF to Supabase Storage
+      const fileContent = await FileSystem.readAsStringAsync(pdfFile.uri, {
+        encoding: FileSystem.EncodingType.Base64,
+      });
+      
+      const filePath = `uploads/${pdfFile.name}`;
+      
+      const { error: uploadError } = await supabase.storage
+        .from('documents')
+        .upload(filePath, decode(fileContent), {
+          contentType: 'application/pdf',
+          upsert: true,
+        });
+
+      if (uploadError) {
+        throw uploadError;
+      }
+
+      // 2. Call the Edge Function with the path to the uploaded file
+      const { data, error: functionError } = await supabase.functions.invoke('pdf-to-image', {
+        body: { filePath },
+      });
+
+      if (functionError) {
+        throw functionError;
+      }
+
+      setImageUrl(data.imageUrl);
+
+    } catch (error) {
+      console.error('Error converting file:', error);
+      Alert.alert('Error', 'There was an error converting your file.');
+    } finally {
       setLoading(false);
-    }, 2000);
+    }
   };
 
   return (

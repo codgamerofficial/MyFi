@@ -1,51 +1,68 @@
-import React, { useState } from 'react';
-import { View, Text, TextInput, Button, StyleSheet, ActivityIndicator, Alert } from 'react-native';
+import React, { useState, useEffect } from 'react';
+import { View, Text, TextInput, Button, StyleSheet, Alert } from 'react-native';
 import { Video } from 'expo-av';
+import { supabase } from '@/lib/supabase';
+import { RealtimeChannel } from '@supabase/supabase-js';
 
 export default function TextToVideoScreen() {
   const [script, setScript] = useState('');
+  const [jobId, setJobId] = useState('');
   const [videoUrl, setVideoUrl] = useState('');
   const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState('');
+
+  let channel: RealtimeChannel | undefined;
+
+  useEffect(() => {
+    if (jobId) {
+      // Subscribe to changes in the video_jobs table for this job
+      channel = supabase
+        .channel(`video_jobs:${jobId}`)
+        .on(
+          'postgres_changes',
+          { event: 'UPDATE', schema: 'public', table: 'video_jobs', filter: `id=eq.${jobId}` },
+          (payload) => {
+            const newStatus = payload.new.status;
+            setStatus(newStatus);
+            if (newStatus === 'completed') {
+              setVideoUrl(payload.new.video_url);
+              setLoading(false);
+              setJobId('');
+              channel?.unsubscribe();
+            }
+          }
+        )
+        .subscribe();
+    }
+
+    return () => {
+      channel?.unsubscribe();
+    };
+  }, [jobId]);
 
   const generateVideo = async () => {
     if (!script.trim()) {
-      Alert.alert('Empty Script', 'Please enter a script to generate the video.');
+      Alert.alert('Empty Script', 'Please enter a script.');
       return;
     }
 
     setLoading(true);
     setVideoUrl('');
+    setStatus('Starting...');
 
     try {
-      // In a real application, you would send the script to your own backend server.
-      // This server would then securely call the text-to-video generation service's API.
-      // This is crucial to protect your API keys and manage usage.
-      const response = await fetch('https://your-backend-service.com/api/generate-video', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ script: script }),
+      const { data, error } = await supabase.functions.invoke('text-to-video', {
+        body: { script },
       });
 
-      if (!response.ok) {
-        // For demonstration, we'll use a placeholder since the above URL is not real.
-        // In a real scenario, you'd handle the error properly.
-        throw new Error('Failed to generate video.');
-      }
-
-      const data = await response.json();
+      if (error) throw error;
       
-      // The backend would return the URL of the generated video.
-      setVideoUrl(data.videoUrl);
+      setJobId(data.jobId);
+      setStatus('Generating video... this may take a minute.');
 
     } catch (error) {
-      console.error(error);
-      // Simulating a successful response with a placeholder for demonstration purposes
-      const placeholderVideoUrl = 'http://d23dyxeqlo5psv.cloudfront.net/big_buck_bunny.mp4';
-      setVideoUrl(placeholderVideoUrl);
-      // Alert.alert('Generation Failed', 'There was an error generating the video. Please try again.');
-    } finally {
+      console.error('Error generating video:', error);
+      Alert.alert('Error', 'There was an error starting the video generation.');
       setLoading(false);
     }
   };
@@ -53,18 +70,22 @@ export default function TextToVideoScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.description}>
-        Enter a script to generate a video with voiceover and captions.
+        Enter a script to generate a video.
       </Text>
       <TextInput
         style={styles.input}
-        placeholder="Type or paste your script here..."
+        placeholder="e.g., A futuristic city with flying cars"
         value={script}
         onChangeText={setScript}
         multiline
       />
       <Button title={loading ? 'Generating...' : 'Generate Video'} onPress={generateVideo} disabled={loading} />
 
-      {loading && <ActivityIndicator size="large" color="#0000ff" style={styles.loader} />}
+      {loading && (
+        <View style={styles.statusContainer}>
+          <Text style={styles.statusText}>{status}</Text>
+        </View>
+      )}
 
       {videoUrl ? (
         <Video
@@ -105,8 +126,12 @@ const styles = StyleSheet.create({
     paddingTop: 10,
     textAlignVertical: 'top',
   },
-  loader: {
+  statusContainer: {
     marginTop: 20,
+  },
+  statusText: {
+    fontSize: 16,
+    color: 'gray',
   },
   video: {
     width: 320,

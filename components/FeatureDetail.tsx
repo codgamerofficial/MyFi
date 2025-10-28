@@ -1,5 +1,6 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, StyleSheet } from 'react-native';
+import { ThemedView, ThemedText } from '@/components/Themed';
 
 type FeatureDetailProps = {
   title: string;
@@ -8,10 +9,10 @@ type FeatureDetailProps = {
 
 export default function FeatureDetail({ title, description }: FeatureDetailProps) {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>{title}</Text>
-      <Text style={styles.description}>{description}</Text>
-    </View>
+    <ThemedView style={styles.container}>
+      <ThemedText style={styles.title}>{title}</ThemedText>
+      <ThemedText style={styles.description}>{description}</ThemedText>
+    </ThemedView>
   );
 }
 

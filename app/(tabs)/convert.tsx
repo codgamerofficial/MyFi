@@ -2,6 +2,9 @@ import React from 'react';
 import { ScrollView, StyleSheet } from 'react-native';
 import FeatureCard from '@/components/FeatureCard';
 import { useRouter } from 'expo-router';
+import { ThemedView } from '@/components/Themed';
+import FloatingShapes from '@/components/FloatingShapes';
+import Title3D from '@/components/Title3D';
 
 export default function ConvertScreen() {
   const router = useRouter();
@@ -34,24 +37,31 @@ export default function ConvertScreen() {
   ];
 
   return (
-    <ScrollView contentContainerStyle={styles.container}>
-      {features.map((feature, index) => (
-        <FeatureCard
-          key={index}
-          title={feature.title}
-          description={feature.description}
-          icon={feature.icon as any}
-          onPress={feature.onPress}
-        />
-      ))}
-    </ScrollView>
+    <ThemedView style={styles.container}>
+      <FloatingShapes />
+      <ScrollView contentContainerStyle={styles.scrollContainer}>
+        <Title3D />
+        {features.map((feature, index) => (
+          <FeatureCard
+            key={index}
+            title={feature.title}
+            description={feature.description}
+            icon={feature.icon as any}
+            onPress={feature.onPress}
+          />
+        ))}
+      </ScrollView>
+    </ThemedView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
+    flex: 1,
+  },
+  scrollContainer: {
     flexGrow: 1,
-    paddingVertical: 20,
+    paddingVertical: 30,
     alignItems: 'center',
   },
 });

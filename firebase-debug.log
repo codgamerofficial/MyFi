@@ -2,79 +2,435 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:41:48.295Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:41:48.297Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:45.595Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:45.597Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.737Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.737Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.738Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.738Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.739Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.739Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.739Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.739Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.740Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.740Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.740Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.740Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.740Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.741Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.741Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.741Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.741Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.741Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.748Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.749Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.749Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.749Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.749Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.749Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.750Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.750Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.750Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.750Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.751Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.751Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.752Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.752Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.752Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.752Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.752Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.753Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.753Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.753Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:52:47.754Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.754Z] No OAuth tokens found
+[debug] [2025-10-28T17:52:47.754Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T17:52:49.879Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T17:52:51.998Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:41:51.843Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:41:51.845Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:53:29.524Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:53:29.526Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:41:51.975Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:41:51.978Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.439Z] Running auto auth
-[debug] [2025-10-28T16:42:09.441Z] Running auto auth
-[debug] [2025-10-28T16:42:09.440Z] Running auto auth
-[debug] [2025-10-28T16:42:09.442Z] Running auto auth
-[debug] [2025-10-28T16:42:09.453Z] Running auto auth
-[debug] [2025-10-28T16:42:09.454Z] Running auto auth
+[debug] [2025-10-28T17:54:29.522Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:29.522Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:37.021Z] Running auto auth
+[debug] [2025-10-28T17:54:37.022Z] Running auto auth
+[debug] [2025-10-28T17:54:37.022Z] Running auto auth
+[debug] [2025-10-28T17:54:37.023Z] Running auto auth
+[debug] [2025-10-28T17:54:37.042Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.042Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.043Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.043Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.044Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.044Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.052Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.052Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.053Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.053Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.071Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.071Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.072Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.073Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.074Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.074Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.075Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.075Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.076Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.076Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.077Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.077Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.078Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T17:54:37.078Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.087Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.087Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.088Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.089Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.089Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.089Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.091Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.091Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.091Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.091Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.092Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.092Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.093Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.094Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.095Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.095Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.096Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.096Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.097Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.097Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.098Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.098Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.099Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T17:54:37.099Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.121Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.122Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.122Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.122Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.123Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.123Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.124Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.124Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.125Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.125Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.126Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.126Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.127Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.127Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.128Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.128Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.128Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.128Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.129Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.129Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.130Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.130Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.131Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T17:54:37.131Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.155Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.155Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.156Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.156Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.156Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.156Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.157Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.157Z] No OAuth tokens found
+[debug] [2025-10-28T17:54:37.157Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.158Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.158Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.159Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.159Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.159Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.160Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.160Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.161Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.161Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.162Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.162Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.163Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T17:54:37.163Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:37.163Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T17:54:37.164Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T17:54:38.146Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T17:54:38.146Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T17:54:38.151Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T17:54:38.151Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T17:54:38.175Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com 200
+[debug] [2025-10-28T17:54:38.175Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.182Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-10-28T17:54:38.182Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.186Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T17:54:38.186Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.191Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T17:54:38.191Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.193Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-10-28T17:54:38.193Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.197Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com 200
+[debug] [2025-10-28T17:54:38.197Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.202Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com 200
+[debug] [2025-10-28T17:54:38.202Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.205Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T17:54:38.205Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.207Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com 200
+[debug] [2025-10-28T17:54:38.207Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/fcm.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.212Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T17:54:38.212Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.214Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-10-28T17:54:38.215Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.223Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T17:54:38.223Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T17:54:38.224Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T17:54:38.224Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T17:54:38.224Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T17:54:38.225Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.226Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-10-28T17:54:38.227Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.231Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-10-28T17:54:38.231Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.235Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T17:54:38.235Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.237Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T17:54:38.237Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.238Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T17:54:38.238Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.239Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com 200
+[debug] [2025-10-28T17:54:38.239Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.245Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T17:54:38.245Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.246Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T17:54:38.246Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.247Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-10-28T17:54:38.247Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.251Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-10-28T17:54:38.251Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.254Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-10-28T17:54:38.255Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.259Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com 200
+[debug] [2025-10-28T17:54:38.259Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.263Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T17:54:38.263Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T17:54:38.264Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com 200
+[debug] [2025-10-28T17:54:38.264Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.508Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.508Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.269Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.269Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.509Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.510Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.518Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.519Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.520Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.520Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.270Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.270Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.272Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T17:54:38.272Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T17:54:38.274Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.274Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.529Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.529Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.531Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.531Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.529Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.529Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.530Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.530Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.275Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.275Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.277Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com 200
+[debug] [2025-10-28T17:54:38.277Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/storage.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.533Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.533Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.281Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.282Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.534Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.534Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.540Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.540Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.541Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.542Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T17:54:38.282Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T17:54:38.284Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.545Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.546Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-10-28T16:42:09.547Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-10-28T16:42:09.547Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.155Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.156Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.161Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.162Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.162Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.162Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.163Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.163Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.163Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.163Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.171Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.171Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.171Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.171Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.172Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.172Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.172Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.172Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.172Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.172Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.173Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.173Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.173Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.173Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.173Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.173Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.173Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.174Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.175Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.175Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.175Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.175Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.176Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.176Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:29.176Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:29.176Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:29.177Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.177Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.198Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.199Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.200Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.200Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.202Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T18:08:29.202Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.203Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.203Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.204Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.204Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.206Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T18:08:29.206Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.207Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T18:08:29.207Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:29.641Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T18:08:29.642Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:30.193Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T18:08:30.193Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T18:08:30.204Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T18:08:30.204Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T18:08:30.235Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T18:08:30.235Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:30.235Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T18:08:30.235Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:30.246Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T18:08:30.246Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:30.256Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T18:08:30.257Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:30.259Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T18:08:30.260Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:30.261Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:30.261Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:30.262Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:30.263Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:43.419Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.420Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.428Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.428Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.429Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.429Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.429Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.430Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.430Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.430Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.438Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.438Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.438Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.438Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.439Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.439Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.439Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.439Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.440Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.440Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.463Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.463Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.465Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.465Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.466Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T18:08:43.467Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:43.471Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.471Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.472Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.472Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.472Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.472Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.473Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.473Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.473Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.473Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.475Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.475Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.475Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.475Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.475Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.475Z] No OAuth tokens found
+[debug] [2025-10-28T18:08:43.475Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:43.475Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:43.476Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.476Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.477Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.477Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.478Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-10-28T18:08:43.478Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:43.479Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [none]
+[debug] [2025-10-28T18:08:43.479Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com x-goog-quota-user=projects/filegenie-app-1
+[debug] [2025-10-28T18:08:44.468Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T18:08:44.468Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T18:08:44.481Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com 403
+[debug] [2025-10-28T18:08:44.482Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseio.com [omitted]
+[debug] [2025-10-28T18:08:44.779Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T18:08:44.779Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:44.779Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T18:08:44.780Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:44.780Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-28T18:08:44.780Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:44.781Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-10-28T18:08:44.781Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-10-28T18:08:44.785Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T18:08:44.785Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.787Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.787Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.788Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.789Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[debug] [2025-10-28T18:08:44.792Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com 200
+[debug] [2025-10-28T18:08:44.792Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/filegenie-app-1/services/firestore.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.798Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.798Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.799Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.799Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.802Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.802Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-10-28T18:08:44.803Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-28T18:08:44.803Z] > authorizing via signed-in user (bongo24ghanta09@gmail.com)

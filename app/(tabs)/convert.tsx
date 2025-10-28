@@ -2,9 +2,10 @@ import React from 'react';
 import { ScrollView, StyleSheet } from 'react-native';
 import FeatureCard from '@/components/FeatureCard';
 import { useRouter } from 'expo-router';
-import { ThemedView } from '@/components/Themed';
+import { ThemedView } from '@/components/ThemedView'; // Corrected import
 import FloatingShapes from '@/components/FloatingShapes';
 import Title3D from '@/components/Title3D';
+import { ThemedText } from '@/components/ThemedText'; // Corrected import
 
 export default function ConvertScreen() {
   const router = useRouter();

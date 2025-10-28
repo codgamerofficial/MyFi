@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { StyleSheet } from 'react-native';
 import Animated, { useSharedValue, withTiming, Easing } from 'react-native-reanimated';
-import { ThemedView, ThemedText } from '@/components/Themed';
+import { ThemedView } from '@/components/ThemedView'; // Corrected import
+import { ThemedText } from '@/components/ThemedText'; // Corrected import
 
 export default function SplashScreen() {
   const scale = useSharedValue(0.8);
@@ -43,7 +44,5 @@ const styles = StyleSheet.create({
   logo: {
     fontSize: 60,
     fontWeight: 'bold',
-    // A modern, cool gradient would be great here, but that requires more libraries.
-    // For now, a clean, themed text color will look sharp.
   },
 });

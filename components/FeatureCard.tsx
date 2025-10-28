@@ -1,7 +1,8 @@
 import React from 'react';
 import { TouchableOpacity, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { ThemedView, ThemedText } from '@/components/Themed';
+import { ThemedView } from '@/components/ThemedView'; // Corrected import
+import { ThemedText } from '@/components/ThemedText'; // Corrected import
 import Animated, { useSharedValue, useAnimatedStyle, withSpring } from 'react-native-reanimated';
 import { useTheme } from '@/hooks/useTheme';
 

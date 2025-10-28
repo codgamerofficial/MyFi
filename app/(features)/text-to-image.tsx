@@ -76,7 +76,7 @@ const styles = StyleSheet.create({
     marginBottom: 20,
     paddingHorizontal: 10,
   },
-  loader:. {
+  loader: {
     marginTop: 20,
   },
   image: {

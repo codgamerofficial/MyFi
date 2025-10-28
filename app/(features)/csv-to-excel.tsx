@@ -127,7 +127,7 @@ const styles = StyleSheet.create({
   convertButton: {
     marginTop: 20,
   },
-  downloadButton:. {
+  downloadButton: {
     marginTop: 20,
   },
 });

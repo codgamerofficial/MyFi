@@ -1,6 +1,7 @@
 import React from 'react';
-import { View, StyleSheet } from 'react-native';
-import { ThemedView, ThemedText } from '@/components/Themed';
+import { StyleSheet } from 'react-native';
+import { ThemedView } from '@/components/ThemedView'; // Corrected import
+import { ThemedText } from '@/components/ThemedText'; // Corrected import
 
 type FeatureDetailProps = {
   title: string;
